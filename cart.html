@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Marmelad&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- fontawesome -->
+    <script src="https://kit.fontawesome.com/1df42cf205.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <section class="container">
+        <div class="section-heading">
+            <h1 class="heading">Shopping Cart</h1>
+            <div class="breadcrum">
+                <span>Home</span>
+                <span>/</span>
+                <span>Cart</span>
+            </div>
+        </div>
+
+        <div>
+            <!-- div1 -->
+            <div class="product-section">
+                <!-- product table -->
+                <div>
+                    <table>
+                        <!-- judul tabel -->
+                        <tr class="tabel-header">
+                            <th class="border-header-left"></th>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th class="border-header-right">Subtotal</th>
+                        </tr>
+
+                        <!-- isi -->
+                        <tr class="tabel-row">
+                            <td>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" width="25" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"
+                                        style="cursor: pointer;" />
+                                </svg>
+                            </td>
+                            <td class="table-row-item">
+                                <img src="https://png.pngtree.com/png-clipart/20190515/original/pngtree-orange-png-png-image_3619070.jpg"
+                                    alt="" width="50px" style="border: 1px solid gray; border-radius: 15px;">
+                                <div class="td-heading">
+                                    <span>Fresh Orange</span>
+                                    <span class="gram">500g</span>
+                                </div>
+                            </td>
+                            <td>$11.75</td>
+                            <td>
+                                <div class="counter">
+                                    <span id="minus">-</span>
+                                    <span id="quantity">7</span>
+                                    <span id="plus">+</span>
+                                </div>
+                            </td>
+                            <td>$82.25</td>
+                        </tr>
+                        <tr class="tabel-row">
+                            <td>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" width="25" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"
+                                        style="cursor: pointer;" />
+                                </svg>
+                            </td>
+                            <td class="table-row-item">
+                                <img src="https://png.pngtree.com/png-clipart/20231028/original/pngtree-onions-png-image_13446081.png"
+                                    alt="" width="50px" style="border: 1px solid gray; border-radius: 15px;">
+                                <div class="td-heading">
+                                    <span>Red Onion</span>
+                                    <span class="gram">500g</span>
+                                </div>
+                            </td>
+                            <td>$11.75</td>
+                            <td>
+                                <div class="counter">
+                                    <span id="minus">-</span>
+                                    <span id="uantity">7</span>
+                                    <span id="plus">+</span>
+                                </div>
+                            </td>
+                            <td>$82.25</td>
+                        </tr>
+
+                       
+                        <tr class="tabel-row">
+                            <td>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" width="25" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"
+                                        style="cursor: pointer;" />
+                                </svg>
+                            </td>
+                            <td class="table-row-item">
+                                <img src="https://banner2.cleanpng.com/20180320/dgq/av0o7fyho.webp" alt="" width="50px"
+                                    style="border: 1px solid gray; border-radius: 15px;">
+                                <div class="td-heading">
+                                    <span>Fresh Yellow Lemon</span>
+                                    <span class="gram">500g</span>
+                                </div>
+                            </td>
+                            <td>$11.75</td>
+                            <td>
+                                <div class="counter">
+                                    <span id="minus">-</span>
+                                    <span id="uantity">7</span>
+                                    <span id="plus">+</span>
+                                </div>
+                            </td>
+                            <td>$82.25</td>
+                        </tr>
+                        <tr class="tabel-row">
+                            <td>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" width="25" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"
+                                        style="cursor: pointer;" />
+                                </svg>
+                            </td>
+                            <td class="table-row-item">
+                                <img src="https://png.pngtree.com/png-clipart/20250715/original/pngtree-fresh-pomegranate-png-image_21223041.png"
+                                    alt="" width="50px" style="border: 1px solid gray; border-radius: 15px;">
+                                <div class="td-heading">
+                                    <span>Delima</span>
+                                    <span class="gram">500g</span>
+                                </div>
+                            </td>
+                            <td>$11.75</td>
+                            <td>
+                                <div class="counter">
+                                    <span id="minus">-</span>
+                                    <span id="uantity">7</span>
+                                    <span id="plus">+</span>
+                                </div>
+                            </td>
+                            <td>$82.25</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- order summary -->
+                <div>
+                    <div class="order-sumary">
+                        <h1 class="order-title">Order sumary</h1>
+
+                        <div class="garis"></div>
+                        <div class="detail-items">
+                            <div class="detail-item">
+                                <div>items</div>
+                                <div>9</div>
+                            </div>
+                            <div class="detail-item">
+                                <div>Subtotal</div>
+                                <div>$82,25</div>
+                            </div>
+                            <div class="detail-item">
+                                <div>Shipping</div>
+                                <div>$00.00</div>
+                            </div>
+                            <div class="detail-item">
+                                <div>Taxes</div>
+                                <div>$00.00</div>
+                            </div>
+                            <div class="detail-item">
+                                <div>Coupon Discount</div>
+                                <div> -$10.00</div>
+                            </div>
+                            <div class="garis"></div>
+
+                            <div class="detail-item">
+                                <div>Total</div>
+                                <div id="total"> -$72.00</div>
+                            </div>
+
+
+                            <button class="checkout-button">
+                                Proced to checkout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- div2 -->
+            <div>
+                <!-- cupon -->
+                <div class="coupon-code-section">
+                    <div class="coupon-form-section">
+                        <input type="text" placeholder="Coupon Code" class="coupon-form">
+                        <button class="apply-button">Apply Code</button>
+                    </div>
+                    <a href="#" class="link-clear">Clear Shopping Cart</a>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+
+                </div>
+
+            </div>
+
+            <!-- div3 -->
+            
+                <div class="all-title-box">
+
+                    <div class="box">
+                        <img src="https://cdn-icons-png.flaticon.com/128/679/679720.png" alt="" class="image-text">
+                        <div class="box-title">
+                            <h2 class="title-text">Free Shipping</h2>
+                            <h3 class="box-title-descripion"> Free Shippingfor order above $50</h3>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="https://cdn-icons-png.flaticon.com/128/9409/9409781.png" alt="" class="image-text">
+                        <div class="box-title">
+                            <h2 class="title-text">Flexsibel Pyment</h2>
+                            <h3 class="box-title-descripion"> multiple secure Pyment Optinions</h3>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="https://cdn-icons-png.flaticon.com/128/4298/4298847.png" alt="" class="image-text">
+                        <div class="box-title">
+                            <h2 class="title-text">24x7 Suport</h2>
+                            <h3 class="box-title-descripion"> We suport Online all days</h3>
+                        </div>
+                    </div>
+                </div>
+            
+        </div>
+    </section>
+
+    <script>
+        const minus = document.getElementById("minus");
+        const quantity = document.getElementById("quantity");
+        const plus = document.getElementById("plus");
+        const total = document.getElementById("total");
+
+        minus.addEventListener("click", () => {
+            let num = parseInt(quantity.textContent);
+            if (num > 0) quantity.textContent = num - 1;
+        });
+
+        plus.addEventListener("click", () => {
+            let num = parseInt(quantity.textContent);
+            quantity.textContent = num + 1;
+        });
+    </script>
+</body>
+
+</html>
